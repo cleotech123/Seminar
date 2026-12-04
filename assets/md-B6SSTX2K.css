@@ -1,0 +1,1 @@
+.fo-plane[data-v-6a4441eb]{animation:fo-fly-6a4441eb 7s linear infinite}@keyframes fo-fly-6a4441eb{0%{transform:translate(-260px);opacity:0}8%{opacity:1}92%{opacity:1}to{transform:translate(260px);opacity:0}}.fo-arc[data-v-6a4441eb]{opacity:0;animation:fo-pulse-6a4441eb 2.5s ease-out infinite}@keyframes fo-pulse-6a4441eb{0%{opacity:0}30%{opacity:.75}to{opacity:0}}
